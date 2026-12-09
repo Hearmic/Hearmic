@@ -24,6 +24,7 @@ non-technical people can act on.
 
 | Project | What it answers |
 |---|---|
+| [capacity-forecaster](https://github.com/Hearmic/capacity-forecaster) | When must we order servers before we run out? On time in 120/120 backtests vs 54/120 for a straight-line trend |
 | [yorku-event-timing](https://github.com/Hearmic/yorku-event-timing) | When are York students done with class but still on campus? A Monte Carlo model of ~5,100 timetables |
 | [Rent Reset](https://github.com/Hearmic/WRIt-Website) · [live](https://writ.neverhard.com) | Headlines said Toronto rents were falling; new 1-bedroom tenants pay $362/month more than sitting tenants |
 | [AI Displacement Risk](https://github.com/NotAM0nk/MATH1130A-Group-Project) (group) | Is AI adoption changing Canadian wages? Panel regressions over 426 occupations |
