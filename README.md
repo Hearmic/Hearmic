@@ -13,7 +13,7 @@ non-technical people can act on.
 
 ### What I'm building (private repos)
 
-**Leadem** · Founding AI Engineer · May 2025 – present
+**Leadem** · Founding AI Engineer · May 2026 – present
 - A retrieval-augmented generation (RAG) system on Gemini that looks up the business's own information and each customer's past conversations before replying
 - Gemini sorts every new inquiry into the owner's dashboard and extracts details like the customer's name, so returning clients aren't asked twice
 - Messy WhatsApp, Instagram and Telegram messages turned into clean PostgreSQL tables, with funnel reports that refresh on a schedule
